@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <item_option_new action="DELETE">
+    <sys_id>5eb2865b1349493ca6c7f89364c6f9fd</sys_id>
+    <sys_scope display_value="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+    <active>true</active>
+    <cat_item>7887853ee7e949c2b9207c3d89d0dfb5</cat_item>
+    <help_text>I acknowledge and agree to comply with the DoD Computer Information Systems User Agreement</help_text>
+    <mandatory>true</mandatory>
+    <name>dod_cis_agreement</name>
+    <order>999</order>
+    <question_text>DoD CIS User Agreement</question_text>
+    <type>21</type>
+  </item_option_new>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</application>
+        <file_path/>
+        <instance_id>5820f39c3b443a909aefe747f4e45a6f</instance_id>
+        <instance_name>demoalectriallwfzu125794</instance_name>
+        <name>item_option_new_5eb2865b1349493ca6c7f89364c6f9fd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <item_option_new action="INSERT_OR_UPDATE">
+    <sys_id>5eb2865b1349493ca6c7f89364c6f9fd</sys_id>
+    <sys_scope display_value="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+    <active>true</active>
+    <cat_item>7887853ee7e949c2b9207c3d89d0dfb5</cat_item>
+    <help_text>I acknowledge and agree to comply with the DoD Computer Information Systems User Agreement</help_text>
+    <mandatory>true</mandatory>
+    <name>dod_cis_agreement</name>
+    <order>999</order>
+    <question_text>DoD CIS User Agreement</question_text>
+    <type>21</type>
+  </item_option_new>
+</record_update>]]></payload>
+        <payload_hash>-1272873233</payload_hash>
+        <record_name>DoD CIS User Agreement</record_name>
+        <reverted_from/>
+        <source>e366468293a47e903984fed23603d62c</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 04:27:44</sys_created_on>
+        <sys_id>bf66468293a47e903984fed23603d6b8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199e0f962780000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 04:27:44</sys_updated_on>
+        <type>Variable</type>
+        <update_guid>7b664682bda47e9079c7b38aadb246b8</update_guid>
+        <update_guid_history>7b664682bda47e9079c7b38aadb246b8:0,eae28e0e10247e90d0ec1f752326f66e:0,864e794ea9a07e90143ca6c4a6b501a2:-568045903</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="DoD CIS User Agreement">6b8f6a429324be903984fed23603d648</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 07:27:24</sys_created_on>
+        <sys_db_object display_value="" name="item_option_new">item_option_new</sys_db_object>
+        <sys_id>373f86274ce5484093a42f080a319000</sys_id>
+        <sys_metadata>5eb2865b1349493ca6c7f89364c6f9fd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DoD CIS User Agreement</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_parent display_value="SIPR Network Access Request">7887853ee7e949c2b9207c3d89d0dfb5</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_scope_delete display_value="">247f0756946247bab08c1ef36bfa6269</sys_scope_delete>
+        <sys_update_name>item_option_new_5eb2865b1349493ca6c7f89364c6f9fd</sys_update_name>
+        <sys_update_version display_value="item_option_new_5eb2865b1349493ca6c7f89364c6f9fd">bf66468293a47e903984fed23603d6b8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 07:27:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

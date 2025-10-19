@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c1225700932c7a102378f60d2603d609" label="Capt User Uic Mapping" max_length="40" name="x_snc_capt_user_uic_mapping" type="collection">
+        <element attributes="encode_utf8=false" label="User" mandatory="true" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element attributes="encode_utf8=false" label="UIC" mandatory="true" max_length="32" name="uic" reference="x_snc_capt_uic" type="reference"/>
+        <index name="index">
+            <element name="uic"/>
+        </index>
+        <index name="index2">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2025-10-08 03:02:29</sys_created_on>
-            <sys_id>e4697ac093a47a102378f60d2603d6ba</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>uic_type</sys_name>
             <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2025-10-08 03:02:29</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>20697ac093a47a102378f60d2603d6ba</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2025-10-08 03:02:29</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>60697ac093a47a102378f60d2603d6ba</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2025-10-08 03:02:29</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>a0697ac093a47a102378f60d2603d6ba</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2025-10-08 03:02:29</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>e0697ac093a47a102378f60d2603d6ba</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>

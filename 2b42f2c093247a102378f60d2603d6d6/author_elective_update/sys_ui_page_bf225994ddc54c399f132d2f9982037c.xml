@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_page action="DELETE">
+    <sys_id>bf225994ddc54c399f132d2f9982037c</sys_id>
+    <sys_scope display_value="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+    <category/>
+    <client_script/>
+    <description/>
+    <direct>true</direct>
+    <endpoint>x_snc_capt_portal.do</endpoint>
+    <html><![CDATA[
+<!-- @fluent-import-html WARNING: This file was imported from the output of a static build. Modifications of any kind are likely to result in unintended behavior. In most cases, you should edit the source file of the HTML imported below. If you are absolutely certain you want to take control of this HTML, you can remove this comment to prevent the SDK from regenerating it. However, you will then be responsible for the management of this HTML in your Fluent file. -->
+<html>
+  <head>
+    <title>U.S. Navy Command Access Portal (CAPT)</title>
+    <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- @sdk:now-ux-globals -->
+        <!-- Resolved from sdk:now-ux-globals tag at NowSDK build time to support earlier Glide releases -->
+        <script>window.NOW = {};
+window.NOW.user = {};
+window.NOW.batch_glide_ajax_requests = false;
+window.g_ck = "$[gs.getSession().getSessionToken()]";</script>
+        <!-- Include ServiceNow's required scripts -->
+        <g:requires name="scripts/doctype/functions_bootstrap14.js"></g:requires>
+        <g:requires name="scripts/lib/prototype.js"></g:requires>
+        <g:requires name="scripts/classes/ajax/GlideURL.js"></g:requires>
+        <g:requires name="scripts/doctype/CustomEventManager.js"></g:requires>
+        <g:requires name="scripts/classes/ajax/GlideAjax.js"></g:requires>
+        <g:requires name="scripts/classes/GlideUser.js"></g:requires>
+        <g2:client_script type="user"></g2:client_script>
+        <link rel="preload" href="/uxasset/set-cache-buster/$[UxFrameworkScriptables.getFlushTimestamp()].js" as="script"></link>
+        <link data-source-id="glide-theme" rel="stylesheet" href="/$uxappimmutables.do?sysparm_request_type=ux_theme$[AMP]sysparm_app_sys_id=c86a62e2c7022010099a308dc7c26022$[AMP]uxpcb=$[UxFrameworkScriptables.getFlushTimestamp()]"></link>
+        <script type="module" src="/uxasset/externals/@devsnc/library-uxf/index.jsdbx"></script>
+        <!-- @sdk:now-ux-globals -->
+        <script src="/uxasset/externals/x_snc_capt/main.jsdbx" type="module"></script>
+      </meta>
+    </meta>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>]]></html>
+    <name>portal</name>
+    <processing_script/>
+  </sys_ui_page>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</application>
+        <file_path/>
+        <instance_id>5820f39c3b443a909aefe747f4e45a6f</instance_id>
+        <instance_name>demoalectriallwfzu125794</instance_name>
+        <name>sys_ui_page_bf225994ddc54c399f132d2f9982037c</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;
+  &lt;sys_ui_page action="INSERT_OR_UPDATE"&gt;
+    &lt;sys_id&gt;bf225994ddc54c399f132d2f9982037c&lt;/sys_id&gt;
+    &lt;sys_scope display_value="x_snc_capt"&gt;2b42f2c093247a102378f60d2603d6d6&lt;/sys_scope&gt;
+    &lt;category/&gt;
+    &lt;client_script/&gt;
+    &lt;description/&gt;
+    &lt;direct&gt;true&lt;/direct&gt;
+    &lt;endpoint&gt;x_snc_capt_portal.do&lt;/endpoint&gt;
+    &lt;html&gt;&lt;![CDATA[
+&lt;!-- @fluent-import-html WARNING: This file was imported from the output of a static build. Modifications of any kind are likely to result in unintended behavior. In most cases, you should edit the source file of the HTML imported below. If you are absolutely certain you want to take control of this HTML, you can remove this comment to prevent the SDK from regenerating it. However, you will then be responsible for the management of this HTML in your Fluent file. --&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;U.S. Navy Command Access Portal (CAPT)&lt;/title&gt;
+    &lt;meta charset="utf-8"&gt;
+      &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+        &lt;!-- @sdk:now-ux-globals --&gt;
+        &lt;!-- Resolved from sdk:now-ux-globals tag at NowSDK build time to support earlier Glide releases --&gt;
+        &lt;script&gt;window.NOW = {};
+window.NOW.user = {};
+window.NOW.batch_glide_ajax_requests = false;
+window.g_ck = "$[gs.getSession().getSessionToken()]";&lt;/script&gt;
+        &lt;!-- Include ServiceNow's required scripts --&gt;
+        &lt;g:requires name="scripts/doctype/functions_bootstrap14.js"&gt;&lt;/g:requires&gt;
+        &lt;g:requires name="scripts/lib/prototype.js"&gt;&lt;/g:requires&gt;
+        &lt;g:requires name="scripts/classes/ajax/GlideURL.js"&gt;&lt;/g:requires&gt;
+        &lt;g:requires name="scripts/doctype/CustomEventManager.js"&gt;&lt;/g:requires&gt;
+        &lt;g:requires name="scripts/classes/ajax/GlideAjax.js"&gt;&lt;/g:requires&gt;
+        &lt;g:requires name="scripts/classes/GlideUser.js"&gt;&lt;/g:requires&gt;
+        &lt;g2:client_script type="user"&gt;&lt;/g2:client_script&gt;
+        &lt;link rel="preload" href="/uxasset/set-cache-buster/$[UxFrameworkScriptables.getFlushTimestamp()].js" as="script"&gt;&lt;/link&gt;
+        &lt;link data-source-id="glide-theme" rel="stylesheet" href="/$uxappimmutables.do?sysparm_request_type=ux_theme$[AMP]sysparm_app_sys_id=c86a62e2c7022010099a308dc7c26022$[AMP]uxpcb=$[UxFrameworkScriptables.getFlushTimestamp()]"&gt;&lt;/link&gt;
+        &lt;script type="module" src="/uxasset/externals/@devsnc/library-uxf/index.jsdbx"&gt;&lt;/script&gt;
+        &lt;!-- @sdk:now-ux-globals --&gt;
+        &lt;script src="/uxasset/externals/x_snc_capt/main.jsdbx" type="module"&gt;&lt;/script&gt;
+      &lt;/meta&gt;
+    &lt;/meta&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div id="root"&gt;&lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;]]&gt;&lt;/html&gt;
+    &lt;name&gt;portal&lt;/name&gt;
+    &lt;processing_script/&gt;
+  &lt;/sys_ui_page&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>1603639736</payload_hash>
+        <record_name>portal</record_name>
+        <reverted_from/>
+        <source>aff27d869368fe102378f60d2603d633</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 03:02:48</sys_created_on>
+        <sys_id>73f27d869368fe102378f60d2603d6b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199e0aba1a60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 03:02:48</sys_updated_on>
+        <type>UI Page</type>
+        <update_guid>33f27d865068fe10ab8dc97a6b4932b5</update_guid>
+        <update_guid_history>33f27d865068fe10ab8dc97a6b4932b5:1603639736</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-15 05:38:10</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_page">sys_ui_page</sys_db_object>
+        <sys_id>5029584e86f7464a9630850dbf3b7404</sys_id>
+        <sys_metadata>bf225994ddc54c399f132d2f9982037c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>portal</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_scope_delete display_value="">247f0756946247bab08c1ef36bfa6269</sys_scope_delete>
+        <sys_update_name>sys_ui_page_bf225994ddc54c399f132d2f9982037c</sys_update_name>
+        <sys_update_version display_value="sys_ui_page_bf225994ddc54c399f132d2f9982037c">73f27d869368fe102378f60d2603d6b5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-15 05:38:10</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

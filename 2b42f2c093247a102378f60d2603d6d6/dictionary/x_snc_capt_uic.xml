@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7759f6c093a47a102378f60d2603d6b3" label="Unit Identification Code (UIC)" max_length="40" name="x_snc_capt_uic" type="collection">
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Unit Name" mandatory="true" max_length="255" name="unit_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="UIC Code" mandatory="true" max_length="20" name="uic_code" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Location" max_length="255" name="location" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="UIC Type" mandatory="true" max_length="40" name="uic_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Parent UIC" sequence="0" value="parent"/>
+                <element inactive_on_update="false" label="I-Stop UIC" sequence="1" value="istop"/>
+                <element inactive_on_update="false" label="PCS UIC" sequence="2" value="pcs"/>
+                <element inactive_on_update="false" label="Standard UIC" sequence="3" value="standard"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Parent UIC" max_length="32" name="parent_uic" reference="x_snc_capt_uic" type="reference"/>
+        <index name="index">
+            <element name="parent_uic"/>
+        </index>
+    </element>
+</database>

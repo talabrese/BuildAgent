@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <item_option_new action="DELETE">
+    <sys_id>79f23d3f5e514ae78a7b258025a15895</sys_id>
+    <sys_scope display_value="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+    <active>true</active>
+    <cat_item>7887853ee7e949c2b9207c3d89d0dfb5</cat_item>
+    <help_text>Select your Unit Identification Code</help_text>
+    <mandatory>true</mandatory>
+    <name>requesting_uic</name>
+    <order>300</order>
+    <question_text>Your UIC</question_text>
+    <reference>x_snc_capt_uic</reference>
+    <type>8</type>
+  </item_option_new>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</application>
+        <file_path/>
+        <instance_id>5820f39c3b443a909aefe747f4e45a6f</instance_id>
+        <instance_name>demoalectriallwfzu125794</instance_name>
+        <name>item_option_new_79f23d3f5e514ae78a7b258025a15895</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <item_option_new action="INSERT_OR_UPDATE">
+    <sys_id>79f23d3f5e514ae78a7b258025a15895</sys_id>
+    <sys_scope display_value="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+    <active>true</active>
+    <cat_item>7887853ee7e949c2b9207c3d89d0dfb5</cat_item>
+    <help_text>Select your Unit Identification Code</help_text>
+    <mandatory>true</mandatory>
+    <name>requesting_uic</name>
+    <order>300</order>
+    <question_text>Your UIC</question_text>
+    <reference>x_snc_capt_uic</reference>
+    <type>8</type>
+  </item_option_new>
+</record_update>]]></payload>
+        <payload_hash>391085436</payload_hash>
+        <record_name>Your UIC</record_name>
+        <reverted_from/>
+        <source>e366468293a47e903984fed23603d62c</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 04:27:44</sys_created_on>
+        <sys_id>b766468293a47e903984fed23603d6f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199e0f963e10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 04:27:44</sys_updated_on>
+        <type>Variable</type>
+        <update_guid>7366468259a47e905972006922169cf9</update_guid>
+        <update_guid_history>7366468259a47e905972006922169cf9:0,bae2ce0e01247e90c03237c199a40b6b:0,5a4e794e4fa07e90952662b894ce4ccb:1002106046</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Your UIC">b38faa429324be903984fed23603d63f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 07:27:24</sys_created_on>
+        <sys_db_object display_value="" name="item_option_new">item_option_new</sys_db_object>
+        <sys_id>22a86a7f2a6f445c9f02cb404670fc61</sys_id>
+        <sys_metadata>79f23d3f5e514ae78a7b258025a15895</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Your UIC</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_parent display_value="SIPR Network Access Request">7887853ee7e949c2b9207c3d89d0dfb5</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_scope_delete display_value="">247f0756946247bab08c1ef36bfa6269</sys_scope_delete>
+        <sys_update_name>item_option_new_79f23d3f5e514ae78a7b258025a15895</sys_update_name>
+        <sys_update_version display_value="item_option_new_79f23d3f5e514ae78a7b258025a15895">b766468293a47e903984fed23603d6f9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 07:27:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

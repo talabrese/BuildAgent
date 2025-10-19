@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="io_set_item">
+    <io_set_item action="DELETE">
+        <order>80</order>
+        <sc_cat_item display_value="SIPR Network Access Request">7887853ee7e949c2b9207c3d89d0dfb5</sc_cat_item>
+        <sys_class_name>io_set_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 20:37:12</sys_created_on>
+        <sys_id>54647bec93a432503984fed23603d686</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Requestor details.SIPR Network Access Request</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_update_name>io_set_item_54647bec93a432503984fed23603d686</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 20:37:12</sys_updated_on>
+        <variable_set display_value="Requestor details">8feee6b453953110414addeeff7b1262</variable_set>
+    </io_set_item>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</application>
+        <file_path/>
+        <instance_id>5820f39c3b443a909aefe747f4e45a6f</instance_id>
+        <instance_name>demoalectriallwfzu125794</instance_name>
+        <name>io_set_item_54647bec93a432503984fed23603d686</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="io_set_item"><io_set_item action="INSERT_OR_UPDATE"><order>80</order><sc_cat_item display_value="SIPR Network Access Request">7887853ee7e949c2b9207c3d89d0dfb5</sc_cat_item><sys_class_name>io_set_item</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-09 20:37:12</sys_created_on><sys_id>54647bec93a432503984fed23603d686</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Requestor details.SIPR Network Access Request</sys_name><sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package><sys_policy/><sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope><sys_update_name>io_set_item_54647bec93a432503984fed23603d686</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-09 20:37:12</sys_updated_on><variable_set display_value="Requestor details">8feee6b453953110414addeeff7b1262</variable_set></io_set_item></record_update>]]></payload>
+        <payload_hash>-535681415</payload_hash>
+        <record_name>Requestor details.SIPR Network Access Request</record_name>
+        <reverted_from/>
+        <source>4dbdf60893e47a102378f60d2603d6be</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 20:37:12</sys_created_on>
+        <sys_id>d464bbec93a432503984fed23603d690</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199cab12b730000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 20:37:12</sys_updated_on>
+        <type>Catalog Variable Set</type>
+        <update_guid>1864bbec26a4325062d428bfba49e08f</update_guid>
+        <update_guid_history>1864bbec26a4325062d428bfba49e08f:-535681415</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Requestor details.SIPR Network Access Request">8394bf2093e432503984fed23603d6e8</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 20:38:13</sys_created_on>
+        <sys_db_object display_value="" name="io_set_item">io_set_item</sys_db_object>
+        <sys_id>955d5b481fce48398bd67a53d3e95d01</sys_id>
+        <sys_metadata>54647bec93a432503984fed23603d686</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Requestor details.SIPR Network Access Request</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_scope_delete display_value="">247f0756946247bab08c1ef36bfa6269</sys_scope_delete>
+        <sys_update_name>io_set_item_54647bec93a432503984fed23603d686</sys_update_name>
+        <sys_update_version display_value="io_set_item_54647bec93a432503984fed23603d686">d464bbec93a432503984fed23603d690</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 20:38:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
