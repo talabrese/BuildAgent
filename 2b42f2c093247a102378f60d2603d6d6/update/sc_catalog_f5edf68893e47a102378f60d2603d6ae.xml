@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_catalog">
+    <sc_catalog action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description/>
+        <desktop_continue_shopping/>
+        <desktop_home_page/>
+        <desktop_image/>
+        <editors/>
+        <enable_wish_list>false</enable_wish_list>
+        <manager/>
+        <sys_class_name>sc_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 03:22:26</sys_created_on>
+        <sys_id>f5edf68893e47a102378f60d2603d6ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Access Management</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_update_name>sc_catalog_f5edf68893e47a102378f60d2603d6ae</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 03:22:26</sys_updated_on>
+        <title>Access Management</title>
+    </sc_catalog>
+    <sys_translated_text action="delete_multiple" query="documentkey=f5edf68893e47a102378f60d2603d6ae"/>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_snc_capt.security_manager" name="x_snc_capt.security_manager">63ceedb365ad40b9a82462c5385ce6c0</contains>
+        <role display_value="x_snc_capt.command" name="x_snc_capt.command">683fea2618f64830a20a973eab5a7751</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 03:02:31</sys_created_on>
+        <sys_id>853ff6e797ce44a5a30dba40ab8e9fe0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_capt.security_manager.x_snc_capt.command</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_update_name>sys_user_role_contains_853ff6e797ce44a5a30dba40ab8e9fe0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 03:02:31</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

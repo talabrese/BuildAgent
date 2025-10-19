@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_catalog_view_mtom">
+    <sc_catalog_view_mtom action="INSERT_OR_UPDATE">
+        <default>true</default>
+        <sc_catalog display_value="Access Management">f5edf68893e47a102378f60d2603d6ae</sc_catalog>
+        <sys_class_name>sc_catalog_view_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 03:22:26</sys_created_on>
+        <sys_id>6cfdfa8893e47a102378f60d2603d62e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Access Management.catalog_access_management</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_policy/>
+        <sys_portal_page display_value="catalog_access_management">a8fdfa8893e47a102378f60d2603d62c</sys_portal_page>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_update_name>sc_catalog_view_mtom_6cfdfa8893e47a102378f60d2603d62e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 03:22:26</sys_updated_on>
+    </sc_catalog_view_mtom>
+</record_update>

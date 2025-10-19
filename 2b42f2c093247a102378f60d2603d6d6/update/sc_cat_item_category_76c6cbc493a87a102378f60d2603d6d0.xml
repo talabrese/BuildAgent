@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="NSIPS Personnel System Access">d0b4500738d1453c9d1408ae47c00195</sc_cat_item>
+        <sc_category display_value="ISSM">05968b4c93e47a102378f60d2603d626</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 04:01:05</sys_created_on>
+        <sys_id>76c6cbc493a87a102378f60d2603d6d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ISSM.NSIPS Personnel System Access</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_update_name>sc_cat_item_category_76c6cbc493a87a102378f60d2603d6d0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 04:01:05</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

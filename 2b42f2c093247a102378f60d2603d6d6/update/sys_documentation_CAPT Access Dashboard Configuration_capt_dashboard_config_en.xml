@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="capt_dashboard_config" label="Dashboard Configuration" language="en" table="CAPT Access Dashboard Configuration">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>capt_dashboard_config</element>
+            <help/>
+            <hint>Configuration instructions for CAPT Access Dashboard widgets</hint>
+            <label>Dashboard Configuration</label>
+            <language>en</language>
+            <name>CAPT Access Dashboard Configuration</name>
+            <plural>Dashboard Notes</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-08 04:50:42</sys_created_on>
+            <sys_id>e5c81633cd2a46eb8169fe62f8cb13a4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Dashboard Configuration</sys_name>
+            <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+            <sys_update_name>sys_documentation_CAPT Access Dashboard Configuration_capt_dashboard_config_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-08 04:50:42</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

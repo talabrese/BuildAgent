@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="uic_type" table="x_snc_capt_uic" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>uic_type</element>
+            <name>x_snc_capt_uic</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-08 03:02:29</sys_created_on>
+            <sys_id>e4697ac093a47a102378f60d2603d6ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>uic_type</sys_name>
+            <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+            <sys_update_name>sys_choice_x_snc_capt_uic_uic_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>uic_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Parent UIC</label>
+            <language>en</language>
+            <name>x_snc_capt_uic</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-08 03:02:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>20697ac093a47a102378f60d2603d6ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>
+            <value>parent</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>uic_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>I-Stop UIC</label>
+            <language>en</language>
+            <name>x_snc_capt_uic</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-08 03:02:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>60697ac093a47a102378f60d2603d6ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>
+            <value>istop</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>uic_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>PCS UIC</label>
+            <language>en</language>
+            <name>x_snc_capt_uic</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-08 03:02:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a0697ac093a47a102378f60d2603d6ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>
+            <value>pcs</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>uic_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Standard UIC</label>
+            <language>en</language>
+            <name>x_snc_capt_uic</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-08 03:02:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e0697ac093a47a102378f60d2603d6ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-08 03:02:29</sys_updated_on>
+            <value>standard</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

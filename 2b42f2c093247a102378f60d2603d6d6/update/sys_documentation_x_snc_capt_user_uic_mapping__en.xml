@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Capt User Uic Mapping" language="en" table="x_snc_capt_user_uic_mapping">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Capt User Uic Mapping</label>
+            <language>en</language>
+            <name>x_snc_capt_user_uic_mapping</name>
+            <plural>Capt User Uic Mappings</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-08 04:50:40</sys_created_on>
+            <sys_id>8d229f8c936c7a102378f60d2603d63f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Capt User Uic Mapping</sys_name>
+            <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_capt_user_uic_mapping__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-08 04:50:40</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

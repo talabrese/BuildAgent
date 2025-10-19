@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:8cf43c2e-bf06-4b04-a958-2930321b282d",
+  "metadata": {
+    "timestamp": "2025-10-18T07:18:06.627Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.0.2",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-snc-capt",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-snc-capt@1.0.0?sys_scope_id=2b42f2c093247a102378f60d2603d6d6",
+      "description": "Streamlines the access request process for the U.S. Navy, allowing users in any command to request access to any system.",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-snc-capt@1.0.0?sys_scope_id=2b42f2c093247a102378f60d2603d6d6"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-snc-capt@1.0.0?sys_scope_id=2b42f2c093247a102378f60d2603d6d6"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_snc_capt/x-snc-capt/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 03:02:31</sys_created_on>
+        <sys_id>6288e0c4b8894834adb01fec077e8b7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_capt/x-snc-capt/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Command Access Portal" source="x_snc_capt">2b42f2c093247a102378f60d2603d6d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Command Access Portal">2b42f2c093247a102378f60d2603d6d6</sys_scope>
+        <sys_update_name>sys_module_6288e0c4b8894834adb01fec077e8b7b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 03:02:31</sys_updated_on>
+    </sys_module>
+</record_update>
