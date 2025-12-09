@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:7e5a11e1-f48e-4656-bf5d-13a087812b33",
+  "metadata": {
+    "timestamp": "2025-12-09T05:54:11.031Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.1.0",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-snc-joint-system",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-snc-joint-system@1.0.0?sys_scope_id=4e4e86ff2fd1ba109271fd0cbfa4e33d",
+      "description": "[BUILD AGENT GENERATED]:  An application for managing and processing joint systems access authorization requests with a portal interface for catalog item management",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-snc-joint-system@1.0.0?sys_scope_id=4e4e86ff2fd1ba109271fd0cbfa4e33d"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-snc-joint-system@1.0.0?sys_scope_id=4e4e86ff2fd1ba109271fd0cbfa4e33d"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_snc_joint_system/x-snc-joint-system/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 22:22:55</sys_created_on>
+        <sys_id>26929a7a3ba64279a559619447fbdaba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_joint_system/x-snc-joint-system/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Joint System" source="x_snc_joint_system">4e4e86ff2fd1ba109271fd0cbfa4e33d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Joint System">4e4e86ff2fd1ba109271fd0cbfa4e33d</sys_scope>
+        <sys_update_name>sys_module_26929a7a3ba64279a559619447fbdaba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 22:22:55</sys_updated_on>
+    </sys_module>
+</record_update>

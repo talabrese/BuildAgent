@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_theme_asset">
+    <sys_ux_theme_asset action="INSERT_OR_UPDATE">
+        <category>font</category>
+        <name>app.css</name>
+        <sys_class_name>sys_ux_theme_asset</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 22:44:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9f9411eaf59e4952b160c7848903374c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>app.css</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Joint System" source="x_snc_joint_system">4e4e86ff2fd1ba109271fd0cbfa4e33d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Joint System">4e4e86ff2fd1ba109271fd0cbfa4e33d</sys_scope>
+        <sys_update_name>sys_ux_theme_asset_9f9411eaf59e4952b160c7848903374c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 22:44:06</sys_updated_on>
+    </sys_ux_theme_asset>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>933336</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>text/css</content_type>
+        <encryption_context/>
+        <file_name>app.css</file_name>
+        <hash>71191849844398e72ecab5af9978b9fd</hash>
+        <image_height/>
+        <image_width/>
+        <size_bytes>14696</size_bytes>
+        <size_compressed>2883</size_compressed>
+        <state>available</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 22:44:06</sys_created_on>
+        <sys_id>14ad668fd547d3b3c5eea671d644cbc9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 22:44:06</sys_updated_on>
+        <table_name>sys_ux_theme_asset</table_name>
+        <table_sys_id>9f9411eaf59e4952b160c7848903374c</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length>3844</length>
+        <position>0</position>
+        <sys_attachment display_value="app.css" sys_id="14ad668fd547d3b3c5eea671d644cbc9">14ad668fd547d3b3c5eea671d644cbc9</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 22:44:06</sys_created_on>
+        <sys_id>56aed7fe0137f15a99636a3cd2b07b87</sys_id>
+    </sys_attachment_doc>
+</record_update>
